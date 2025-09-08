@@ -1,0 +1,12 @@
+/* tables.css */
+.table-header {
+    background-color: black !important;
+  }
+  
+  .table-header-cell {
+    color: #f3f4f7 !important;
+  }
+  .order-select {
+    max-height: 150px; /* Set the maximum height */
+    overflow-y: auto; /* Enable vertical scrolling */
+  }
